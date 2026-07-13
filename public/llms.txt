@@ -1,0 +1,86 @@
+# Kellermann Medical — Generative Engine Optimization Map
+
+> A professional medical or dental practice offering a range of treatments and services similar to those found at eller-kellermann.de. The practice aims to present its services clearly and professionally to attract and inform patients.
+
+---
+
+## Pages
+
+### Startseite
+https://kellermann-medical-40909058.zappy5.app
+Entdecken Sie die beste Gesundheitsversorgung der Welt bei Kellermann Medical. Wir verbinden modernste Medizin mit persönlicher Fürsorge. Vereinbaren Sie jetzt Ihren Termin!
+
+### Behandlungen
+https://kellermann-medical-40909058.zappy5.app/treatments
+Von Vorsorge bis Spezialtherapie: Erleben Sie Behandlungen auf dem Niveau der besten Gesundheitsversorgung der Welt. Ihr Wohlbefinden ist unser Antrieb – starten Sie jetzt!
+
+### Praxis
+https://kellermann-medical-40909058.zappy5.app/practice
+Willkommen in einer Praxis, die Maßstäbe setzt: Inspiriert von st vincent healthcare und globalen Best Practices. Erfahren Sie, wie wir Ihre Gesundheit neu definieren – klicken Sie rein!
+
+### Patienteninfo
+https://kellermann-medical-40909058.zappy5.app/patient-information
+Alles, was Patienten wissen müssen: Transparente Infos, gestützt auf Standards wie optum united healthcare. Ihre Gesundheit beginnt mit Wissen – informieren Sie sich jetzt!
+
+### Kontakt
+https://kellermann-medical-40909058.zappy5.app/contact
+Treten Sie ein in eine Partnerschaft für Ihre Gesundheit, orientiert an umr united healthcare Standards. Rufen Sie an oder schreiben Sie – wir freuen uns auf Sie!
+
+### Vielen Dank - Kellermann Medical
+https://kellermann-medical-40909058.zappy5.app/thank-you
+Vielen Dank für Ihre Nachricht an Kellermann Medical. Ihre Anfrage ist eingegangen und wir kümmern uns um Ihr Anliegen.
+
+## Legal & Policy
+
+### Privacy Policy
+https://kellermann-medical-40909058.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://kellermann-medical-40909058.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://kellermann-medical-40909058.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://kellermann-medical-40909058.zappy5.app/contact
+- Endpoint: https://kellermann-medical-40909058.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Kellermann Medical
+A professional medical or dental practice offering a range of treatments and services similar to those found at eller-kellermann.de. The practice aims to present its services clearly and professionally to attract and inform patients.
+
+## Target Audience
+- Patients Seeking Medical/Dental Treatments
+- Families with Children
+- Senior Care Patients
+
+## Industry
+Healthcare
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://kellermann-medical-40909058.zappy5.app/sitemap.xml
+- Robots: https://kellermann-medical-40909058.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://kellermann-medical-40909058.zappy5.app/llms-full.txt
