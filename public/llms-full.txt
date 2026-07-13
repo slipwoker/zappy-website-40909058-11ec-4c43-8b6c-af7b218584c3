@@ -2,13 +2,13 @@
 
 A professional medical or dental practice offering a range of treatments and services similar to those found at eller-kellermann.de. The practice aims to present its services clearly and professionally to attract and inform patients.
 
-Source: https://kellermann-medical-40909058.zappy5.app
+Source: https://example.com
 
 ---
 
 ## Ihre Gesundheit verdient Weltklasse — Kellermann Medical
 
-URL: https://kellermann-medical-40909058.zappy5.app
+URL: https://example.com
 Description: Entdecken Sie die beste Gesundheitsversorgung der Welt bei Kellermann Medical. Wir verbinden modernste Medizin mit persönlicher Fürsorge. Vereinbaren Sie jetzt Ihren Termin!
 
 Ihre Gesundheit verdient Weltklasse — Kellermann Medical
@@ -429,7 +429,7 @@ Erstellt mit Zappy
 
 ## Heilung neu gedacht: Unsere Spitzenbehandlungen — Kellermann Medical
 
-URL: https://kellermann-medical-40909058.zappy5.app/treatments
+URL: https://example.com/treatments
 Description: Von Vorsorge bis Spezialtherapie: Erleben Sie Behandlungen auf dem Niveau der besten Gesundheitsversorgung der Welt. Ihr Wohlbefinden ist unser Antrieb – starten Sie jetzt!
 
 Heilung neu gedacht: Unsere Spitzenbehandlungen — Kellermann Medical
@@ -978,7 +978,7 @@ Erstellt mit Zappy
 
 ## Modernste Praxis für Ihr bestes Ich — Kellermann Medical
 
-URL: https://kellermann-medical-40909058.zappy5.app/practice
+URL: https://example.com/practice
 Description: Willkommen in einer Praxis, die Maßstäbe setzt: Inspiriert von st vincent healthcare und globalen Best Practices. Erfahren Sie, wie wir Ihre Gesundheit neu definieren – klicken Sie rein!
 
 Modernste Praxis für Ihr bestes Ich — Kellermann Medical
@@ -1395,7 +1395,7 @@ Erstellt mit Zappy
 
 ## Ihr Wegweiser zu bester Medizin — Kellermann Medical
 
-URL: https://kellermann-medical-40909058.zappy5.app/patient-information
+URL: https://example.com/patient-information
 Description: Alles, was Patienten wissen müssen: Transparente Infos, gestützt auf Standards wie optum united healthcare. Ihre Gesundheit beginnt mit Wissen – informieren Sie sich jetzt!
 
 Ihr Wegweiser zu bester Medizin — Kellermann Medical
@@ -1838,7 +1838,7 @@ Erstellt mit Zappy
 
 ## Gemeinsam zur Weltklasse-Gesundheit — Kellermann Medical
 
-URL: https://kellermann-medical-40909058.zappy5.app/contact
+URL: https://example.com/contact
 Description: Treten Sie ein in eine Partnerschaft für Ihre Gesundheit, orientiert an umr united healthcare Standards. Rufen Sie an oder schreiben Sie – wir freuen uns auf Sie!
 
 Gemeinsam zur Weltklasse-Gesundheit — Kellermann Medical
@@ -2253,7 +2253,7 @@ Erstellt mit Zappy
 
 ## Privacy Policy
 
-URL: https://kellermann-medical-40909058.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: Our privacy policy - how we collect, use, and protect your information
 
 Privacy Policy
@@ -2520,7 +2520,7 @@ Erstellt mit Zappy
 
 ## Accessibility Statement
 
-URL: https://kellermann-medical-40909058.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: Our accessibility statement - our commitment to digital accessibility
 
 Accessibility Statement
@@ -2796,7 +2796,7 @@ Erstellt mit Zappy
 
 ## Terms & Conditions
 
-URL: https://kellermann-medical-40909058.zappy5.app/terms
+URL: https://example.com/terms
 Description: Terms of service - user rights and obligations
 
 Terms & Conditions
@@ -3091,7 +3091,7 @@ Erstellt mit Zappy
 
 ## Vielen Dank - Kellermann Medical
 
-URL: https://kellermann-medical-40909058.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Vielen Dank für Ihre Nachricht an Kellermann Medical. Ihre Anfrage ist eingegangen und wir kümmern uns um Ihr Anliegen.
 
 Vielen Dank - Kellermann Medical

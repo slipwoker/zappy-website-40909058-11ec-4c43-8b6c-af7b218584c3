@@ -7,41 +7,41 @@
 ## Pages
 
 ### Startseite
-https://kellermann-medical-40909058.zappy5.app
+https://example.com
 Entdecken Sie die beste Gesundheitsversorgung der Welt bei Kellermann Medical. Wir verbinden modernste Medizin mit persönlicher Fürsorge. Vereinbaren Sie jetzt Ihren Termin!
 
 ### Behandlungen
-https://kellermann-medical-40909058.zappy5.app/treatments
+https://example.com/treatments
 Von Vorsorge bis Spezialtherapie: Erleben Sie Behandlungen auf dem Niveau der besten Gesundheitsversorgung der Welt. Ihr Wohlbefinden ist unser Antrieb – starten Sie jetzt!
 
 ### Praxis
-https://kellermann-medical-40909058.zappy5.app/practice
+https://example.com/practice
 Willkommen in einer Praxis, die Maßstäbe setzt: Inspiriert von st vincent healthcare und globalen Best Practices. Erfahren Sie, wie wir Ihre Gesundheit neu definieren – klicken Sie rein!
 
 ### Patienteninfo
-https://kellermann-medical-40909058.zappy5.app/patient-information
+https://example.com/patient-information
 Alles, was Patienten wissen müssen: Transparente Infos, gestützt auf Standards wie optum united healthcare. Ihre Gesundheit beginnt mit Wissen – informieren Sie sich jetzt!
 
 ### Kontakt
-https://kellermann-medical-40909058.zappy5.app/contact
+https://example.com/contact
 Treten Sie ein in eine Partnerschaft für Ihre Gesundheit, orientiert an umr united healthcare Standards. Rufen Sie an oder schreiben Sie – wir freuen uns auf Sie!
 
 ### Vielen Dank - Kellermann Medical
-https://kellermann-medical-40909058.zappy5.app/thank-you
+https://example.com/thank-you
 Vielen Dank für Ihre Nachricht an Kellermann Medical. Ihre Anfrage ist eingegangen und wir kümmern uns um Ihr Anliegen.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://kellermann-medical-40909058.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://kellermann-medical-40909058.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://kellermann-medical-40909058.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -51,8 +51,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://kellermann-medical-40909058.zappy5.app/contact
-- Endpoint: https://kellermann-medical-40909058.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -81,6 +81,6 @@ Healthcare
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://kellermann-medical-40909058.zappy5.app/sitemap.xml
-- Robots: https://kellermann-medical-40909058.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://kellermann-medical-40909058.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
